@@ -1,0 +1,33 @@
+HTTrack3.52-0 launched on Thu, 03 Dec 2026 22:09:38 at https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/caselist.htm +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "es, en, *" https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/caselist.htm -O1 C:\Users\HP\OneDrive\Desktop\Web-antigua-surgery\Web-antigua-surgery +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+22:09:39	Info: 	Note: due to https://depts.washington.edu remote robots.txt rules, links beginning with these path will be forbidden: /icons/, /anesth/employment/faculty/cv/ (see in the options to disable this)
+22:44:57	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/888Casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/88results.htm)
+22:45:35	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/331casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/33results.htm)
+22:45:35	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/332casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/33results.htm)
+22:45:36	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/333casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/33results.htm)
+22:45:37	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/334casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/33results.htm)
+22:49:09	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/1311Casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/13results.htm)
+22:50:22	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/011casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/01results.htm)
+22:50:23	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/012casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/01results.htm)
+22:50:24	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/013casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/01results.htm)
+22:50:24	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/014casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/01results.htm)
+22:50:25	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/015casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/01results.htm)
+22:50:26	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/016casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/01results.htm)
+22:50:26	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/017casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/01results.htm)
+22:50:27	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/018casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/01results.htm)
+22:50:28	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/019casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/01results.htm)
+23:00:18	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/866Casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/86results.htm)
+23:01:20	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/1022Casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/102results.htm)
+23:01:21	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/1023Casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/102results.htm)
+23:01:31	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/1002Casethumb.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/100results.htm)
+23:02:22	Error: 	"Not Found" (404) at link https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/surgeryimgs/detail.jpg (from https://depts.washington.edu/surgstus/VirtualPt/surgeryhtml/851xraydetail.htm)
+
+HTTrack Website Copier/3.52-0 mirror complete in 52 minutes 48 seconds : 4490 links scanned, 4469 files written (54796436 bytes overall) [42598364 bytes received at 13446 bytes/sec], 54796267 bytes transferred using HTTP compression in 4466 files, ratio 74%
+(20 errors, 0 warnings, 1 messages)
+(Some links above the start directory were not mirrored. Pass -B (--can-go-up-and-down) to mirror them.)

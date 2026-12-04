@@ -1,0 +1,3 @@
+# Netscape HTTP Cookie File
+# Written by HTTrack Website Copier
+#HttpOnly_depts.washington.edu	FALSE	/	TRUE	0	_affinity	d01|axI7M
